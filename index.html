@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" type="image/png" href="stem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Mujeres por STEM · Ciudad Juárez 2026</title>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#">Mujeres por <span>STEM</span></a>
+      <div class="links">
+        <a href="#impacto">Impacto</a>
+        <a href="#carreras">Carreras</a>
+        <a href="#ruta">Ruta</a>
+        <a href="#juego">Juego</a>
+        <a href="#faq">FAQ</a>
+        <a href="#registro">Registro</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <h1>Mujeres por STEM</h1>
+      <p>Tu futuro en tecnología empieza en Ciudad Juárez. Descubre carreras STEM, conoce a mentoras y prepárate para la universidad con cursos gratuitos (programación, robótica, inteligencia artificial, entre otros).</p>
+      <a class="btn" href="#registro">¡Quiero participar!</a>
+      <a class="btn alt" href="#carreras">Explorar carreras</a>
+    </div>
+  </header>
+
+  <section class="alt" id="impacto">
+    <div class="wrap">
+      <h2>Por qué estudiar STEM en el Instituto Tecnológico de Ciudad Juárez</h2>
+      <p class="sub">Una institución del Tecnológico Nacional de México, en una ciudad con vocación industrial y oportunidades en manufactura avanzada.</p>
+      <div class="grid">
+        <div class="card"><h3>Formación en ingeniería</h3><p>Programas enfocados en ingeniería y tecnología para prepararte para el mundo laboral.</p></div>
+        <div class="card"><h3>Industria</h3><p>Manufactura electrónica, automotriz, aeroespacial y dispositivos médicos demandan ingenieras y técnicas.</p></div>
+        <div class="card"><h3>Frontera</h3><p>Cercanía con El Paso y cadenas de suministro binacionales abren puertas profesionales.</p></div>
+        <div class="card"><h3>Comunidad</h3><p>Mentoras, egresadas y empresas aliadas para acompañarte desde la prepa.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="carreras">
+    <div class="wrap">
+      <h2>Explora carreras STEM</h2>
+      <p class="sub">Elige un área y descubre qué podrías estudiar y dónde trabajar en la región.</p>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="grid" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="alt" id="ruta">
+    <div class="wrap">
+      <h2>Tu ruta de aspirante</h2>
+      <p class="sub">Cuatro pasos para llegar preparada a la universidad.</p>
+      <ol class="steps">
+        <li><div><strong>Explora y descubre.</strong> Prueba un taller introductorio de web, apps, robótica o IA para encontrar qué te apasiona.</div></li>
+        <li><div><strong>Fortalece tus bases.</strong> Repasa matemáticas, física y lógica; muchos exámenes de admisión las evalúan.</div></li>
+        <li><div><strong>Conoce las opciones.</strong> Visita ferias vocacionales y jornadas de puertas abiertas de las universidades locales.</div></li>
+        <li><div><strong>Postula y busca apoyo.</strong> Consulta convocatorias, becas y fechas de inscripción en los sitios oficiales de cada institución.</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Talleres para ti</h2>
+      <div class="grid">
+        <div class="card"><h3>Diseño web</h3><p>Programa tu propio sitio con HTML y CSS.</p></div>
+        <div class="card"><h3>Apps</h3><p>Crea una app móvil con programación por bloques.</p></div>
+        <div class="card"><h3>Robótica</h3><p>Circuitos, LEDs y código para dar vida a tu prototipo.</p></div>
+        <div class="card"><h3>Inteligencia Artificial</h3><p>Entiende cómo aprenden las máquinas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="juego">
+    <div class="wrap">
+      <h2>Juega y programa</h2>
+      <p class="sub">Escribe un programa con comandos para llevar al robot hasta la estrella. ¡Así empieza la programación!</p>
+      <div class="game">
+        <div id="board" aria-label="Tablero del juego"></div>
+        <div class="panel">
+          <h3 id="lvl"></h3>
+          <p id="hint"></p>
+          <div class="cmds">
+            <button class="cmd" data-c="F">Avanzar</button>
+            <button class="cmd" data-c="L">Girar izq.</button>
+            <button class="cmd" data-c="R">Girar der.</button>
+          </div>
+          <div id="prog" aria-label="Tu programa"></div>
+          <div class="cmds">
+            <button class="cmd run" id="run">Ejecutar</button>
+            <button class="cmd" id="undo">Borrar último</button>
+            <button class="cmd" id="clr">Reiniciar</button>
+            <button class="cmd" id="next" hidden>Siguiente nivel</button>
+          </div>
+          <div id="msg" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Preguntas frecuentes</h2><br>
+      <details><summary>¿Necesito experiencia previa?</summary><p>No. Los talleres introductorios parten desde cero.</p></details>
+      <details><summary>¿Tiene costo?</summary><p>Indica aquí si los talleres son gratuitos o su cuota.</p></details>
+      <details><summary>¿Puedo participar si voy en secundaria?</summary><p>Sí, está pensado para estudiantes de secundaria y preparatoria.</p></details>
+      <details><summary>Ya estoy en la universidad, ¿puedo ayudar?</summary><p>¡Claro! Regístrate como mentora y comparte tu experiencia.</p></details>
+    </div>
+  </section>
+
+  <section class="alt" id="registro">
+    <div class="wrap">
+      <h2>Regístrate</h2>
+      <p class="sub">Déjanos tus datos y te avisamos de la próxima convocatoria.</p>
+      <form id="f">
+        <input id="nm" placeholder="Nombre completo" required>
+        <input id="em" type="email" placeholder="Correo electrónico" required>
+        <select id="lv">
+          <option>Secundaria</option>
+          <option>Preparatoria</option>
+          <option>Universidad (mentora)</option>
+        </select>
+        <select id="ar">
+          <option>Programación y web</option>
+          <option>Robótica y electrónica</option>
+          <option>Inteligencia artificial</option>
+          <option>Ingeniería industrial</option>
+          <option>Ciencias y salud</option>
+        </select>
+        <button class="btn" type="submit">Enviar</button>
+        <div id="ok" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">Ciudad Juárez, Chihuahua · 2026</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
